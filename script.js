@@ -17,13 +17,13 @@ function type() {
     }
 
     if (!isDeleting && charIndex === current.length) {
-        setTimeout(() => isDeleting = true, 2000);
+        setTimeout(() => isDeleting = true, 1000);
     } else if (isDeleting && charIndex === 0) {
         isDeleting = false;
         textIndex = (textIndex + 1) % texts.length;
     }
 
-    setTimeout(type, isDeleting ? 50 : 150);
+    setTimeout(type, isDeleting ? 50 : 50);
 }
 
 type();
