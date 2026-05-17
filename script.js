@@ -1,6 +1,6 @@
 
 // Typing Animation
-const texts = ['Web Developer', 'ML Engineer', 'Problem Solver'];
+const texts = ['Web Developer', 'ML Engineer', 'Problem Solver', 'Gen-AI Developer'];
 let textIndex = 0;
 let charIndex = 0;
 let isDeleting = false;
